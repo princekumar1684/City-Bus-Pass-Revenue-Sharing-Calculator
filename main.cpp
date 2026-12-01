@@ -5,7 +5,7 @@
 #include <stdexcept>
 using namespace std;
 
-// Seat Class
+// Seat Classsssssssss
 class Seat
 {
 public:
