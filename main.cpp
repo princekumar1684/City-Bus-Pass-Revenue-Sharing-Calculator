@@ -6,7 +6,7 @@
 using namespace std;
 
 // Seat Classsssssssss
-class Seat
+class Seats
 {
 public:
     char row;
